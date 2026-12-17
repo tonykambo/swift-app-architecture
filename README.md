@@ -1,5 +1,7 @@
 # Swift App Architecture
 
+[![skills.sh](https://skills.sh/b/tonykambo/swift-app-architecture)](https://skills.sh/tonykambo/swift-app-architecture)
+
 An [Agent Skill](https://agentskills.io/) for feature-first MVVM in SwiftUI
 iOS apps. It defines what belongs in a view, view model, service, or shared
 module, and how to wire dependencies, navigation, and tests. The
